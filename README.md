@@ -22,7 +22,7 @@ Website Personal Digital CV bertema **Network Operations Center (NOC)** dengan a
 - JavaScript (vanilla)
 - Hosting: Vercel
 - Version control: Git dan GitHub
-- AI Coding Agent: **[ISI NAMA APLIKASI AI CODING YANG DIPAKAI]**
+- AI Coding Agent: Google Antigravity & Cursor
 
 ## Struktur File
 
