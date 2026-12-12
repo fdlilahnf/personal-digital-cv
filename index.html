@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fadlilah Hanif Ramadhan S — Personal Digital CV | Network &amp; Telecom Engineering</title>
+  <meta name="description" content="Personal Digital CV Fadlilah Hanif Ramadhan S, mahasiswa S.Tr Teknik Telekomunikasi Politeknik Negeri Semarang dengan pengalaman DWDM Engineer Intern (Huawei &amp; Nokia), integrasi MPLS, infrastruktur fiber optik, dan sertifikasi CCNA." />
+  <meta name="keywords" content="Fadlilah Hanif Ramadhan S, Network Engineer, DWDM Engineer, Teknik Telekomunikasi, Politeknik Negeri Semarang, MPLS, Fiber Optik, CCNA, Personal CV" />
+  <meta name="author" content="Fadlilah Hanif Ramadhan S" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#050a14" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Fadlilah Hanif Ramadhan S — Network &amp; Telecom Engineering CV" />
+  <meta property="og:description" content="Digital CV Fadlilah Hanif Ramadhan S — S.Tr Teknik Telekomunikasi Polines, DWDM Engineer Intern (WEAVE), CCNA Certified." />
+  <meta property="og:image" content="./foto.jpg" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Fadlilah Hanif Ramadhan S — Personal Digital CV" />
+  <meta name="twitter:description" content="Mahasiswa S.Tr Teknik Telekomunikasi Polines | DWDM &amp; MPLS | Cisco Networking Academy Certified." />
+  <meta name="twitter:image" content="./foto.jpg" />
+
+  <!-- Inline SVG Favicon (zero extra request) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050a14'/%3E%3Ccircle cx='18' cy='32' r='6' fill='%2300d4ff'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%2338bdf8'/%3E%3Ccircle cx='46' cy='46' r='6' fill='%2300d4ff'/%3E%3Cpath d='M23 29 L41 20 M23 35 L41 44 M46 24 L46 40' stroke='%2300d4ff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Structured Data (tanpa nomor HP atau alamat sesuai privasi) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Fadlilah Hanif Ramadhan S",
+      "email": "mailto:fhramadhan27@gmail.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/fdlilahnf"
+      ],
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "Politeknik Negeri Semarang"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "SMK Negeri 3 Salatiga"
+        }
+      ],
+      "knowsAbout": [
+        "Telecommunication Engineering",
+        "Network Engineering",
+        "DWDM",
+        "MPLS",
+        "Fiber Optic Infrastructure"
+      ]
+    }
+  </script>
+
+  <!-- Prevent flash of incorrect theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('noc-cv-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <!-- Fiber Optic & Network Topology Canvas -->
+  <canvas id="fiber-canvas" aria-hidden="true"></canvas>
+  <div class="noc-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Reading / Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scroll-progress-bar"></span>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#profile" data-section="profile">Profile</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">About Me</a></li>
+          <li><a class="nav-link" href="#education" data-section="education">Education</a></li>
+          <li><a class="nav-link" href="#skills" data-section="skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience" data-section="experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
+          <li><a class="nav-link" href="#certificates" data-section="certificates">Certificates</a></li>
+          <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Ganti mode tampilan gelap atau terang"
+          aria-pressed="false"
+          title="Ganti Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-toggle__label" id="theme-label">NOC Dark</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== 1. PROFILE ==================== -->
+    <section id="profile" class="section section--hero" aria-labelledby="profile-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="noc-badge" role="status">
+            <span class="noc-badge__dot" aria-hidden="true"></span>
+            <span class="mono">OPTICAL LINK: UP</span>
+            <span class="noc-badge__sep" aria-hidden="true">•</span>
+            <span>Telecom &amp; Network Engineering</span>
+          </div>
+
+          <h1 id="profile-heading" class="hero-title">
+            Fadlilah Hanif <span class="text-gradient">Ramadhan S</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Mahasiswa <strong>S.Tr Teknik Telekomunikasi</strong> di
+            <strong>Politeknik Negeri Semarang</strong> <span class="mono tag-inline">2023–Sekarang</span>
+          </p>
+
+          <p class="hero-description">
+            Berfokus pada jaringan telekomunikasi, infrastruktur fiber optik, dan network engineering—dengan
+            pengalaman praktis sebagai <em>DWDM Engineer Intern</em> dalam pemantauan perangkat optik Huawei
+            dan Nokia serta integrasi layanan ke router MPLS.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#experience" class="btn btn--primary">
+              <span>Lihat Pengalaman</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <span>Hubungi Saya</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/fdlilahnf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+              aria-label="Kunjungi LinkedIn Fadlilah Hanif Ramadhan S"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <!-- NOC Quick Telemetry Strip -->
+          <dl class="telemetry-strip">
+            <div class="telemetry-item">
+              <dt class="mono">BIDANG UTAMA</dt>
+              <dd>DWDM (Dense Wavelength Division Multiplexing)</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt class="mono">EKOSISTEM VENDOR</dt>
+              <dd>Huawei &amp; Nokia Optical</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt class="mono">SERTIFIKASI</dt>
+              <dd>CCNA &amp; Linux Unhatched</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="optical-avatar">
+            <div class="optical-avatar__ring optical-avatar__ring--outer" aria-hidden="true"></div>
+            <div class="optical-avatar__ring optical-avatar__ring--inner" aria-hidden="true"></div>
+            <div class="optical-avatar__frame">
+              <img
+                src="./foto.jpg"
+                alt="Foto profil Fadlilah Hanif Ramadhan S"
+                class="optical-avatar__img"
+                width="360"
+                height="360"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="optical-avatar__node optical-avatar__node--top mono" aria-hidden="true">λ 1550 nm</div>
+            <div class="optical-avatar__node optical-avatar__node--bottom mono" aria-hidden="true">RX / TX OK</div>
+          </div>
+
+          <div class="noc-node-card">
+            <div class="noc-node-card__row">
+              <span class="mono text-muted">NODE_ID</span>
+              <span class="mono text-accent">FHR-TELKOM-23</span>
+            </div>
+            <div class="noc-node-card__row">
+              <span class="mono text-muted">ROLE</span>
+              <span>Network &amp; Optical Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME ==================== -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">01 // ABOUT ME</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <p class="section-subtitle">Profil singkat, latar belakang teknik, dan arah rekayasa jaringan.</p>
+        </header>
+
+        <div class="about-grid">
+          <article class="noc-panel about-narrative reveal">
+            <div class="noc-panel__bar">
+              <span class="noc-panel__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mono noc-panel__title">sysinfo://fadlilah-hanif-ramadhan</span>
+            </div>
+            <div class="noc-panel__body">
+              <p>
+                Saya <strong>Fadlilah Hanif Ramadhan S</strong>, mahasiswa program studi
+                <strong>Sarjana Terapan (S.Tr) Teknik Telekomunikasi</strong> di
+                <strong>Politeknik Negeri Semarang</strong> (2023–sekarang) dengan minat kuat di bidang
+                jaringan telekomunikasi dan <em>network engineering</em>.
+              </p>
+              <p>
+                Selama menempuh perkuliahan di jurusan <strong>Teknik Telekomunikasi Politeknik Negeri
+                Semarang</strong>, saya mendalami sistem transmisi optik, arsitektur jaringan
+                telekomunikasi, serta prinsip routing dan switching. Pemahaman akademik tersebut saya
+                aplikasikan langsung di industri melalui pengalaman magang sebagai
+                <strong>DWDM Engineer Intern</strong> di
+                <strong>PT Integrasi Jaringan Ekosistem (WEAVE)</strong>.
+              </p>
+              <p>
+                Di luar aspek teknis jaringan, pengalaman sebagai <strong>Kepala Divisi Eksekutif Team
+                Broadcast PolinesTV</strong> melatih kepemimpinan operasional, koordinasi lintas tim, dan
+                ketenangan saat menjaga keandalan sistem di bawah tekanan waktu nyata.
+              </p>
+            </div>
+          </article>
+
+          <div class="about-pillars reveal" data-delay="120">
+            <article class="pillar-card">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12h4l3-7 6 14 3-7h4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Optical Transport &amp; DWDM</h3>
+                <p>Monitoring perangkat DWDM Huawei &amp; Nokia, analisis jaringan optik, dan pemahaman jalur fiber optik.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="8" height="6" rx="1.5"></rect>
+                  <rect x="14" y="3" width="8" height="6" rx="1.5"></rect>
+                  <rect x="8" y="15" width="8" height="6" rx="1.5"></rect>
+                  <path d="M6 9v3h12V9M12 12v3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Core IP &amp; MPLS Integration</h3>
+                <p>Integrasi lapisan transport DWDM dengan router MPLS serta dasar switching, routing, dan keamanan jaringan CCNA.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 7v5l3 3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Operations &amp; Leadership</h3>
+                <p>Disiplin operasional bergaya NOC dan koordinasi eksekutif tim broadcast untuk menjaga kontinuitas layanan.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. EDUCATION ==================== -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">02 // EDUCATION</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <p class="section-subtitle">Jalur akademik dari rekayasa mekatronika menuju teknik telekomunikasi.</p>
+        </header>
+
+        <div class="timeline-grid">
+          <article class="timeline-card reveal">
+            <div class="timeline-card__meta">
+              <span class="status-pill status-pill--active mono">2023 – Sekarang</span>
+              <span class="mono text-muted">Sarjana Terapan (S.Tr)</span>
+            </div>
+            <h3 class="timeline-card__heading">Politeknik Negeri Semarang, <span class="timeline-card__major">Teknik Telekomunikasi</span></h3>
+            <p class="timeline-card__desc">
+              Menempuh pendidikan vokasi terapan di bidang sistem telekomunikasi, jaringan komputer,
+              transmisi optik, serta infrastruktur komunikasi data modern.
+            </p>
+            <ul class="tag-list" aria-label="Fokus studi Politeknik Negeri Semarang">
+              <li>Jaringan Telekomunikasi</li>
+              <li>Network Engineering</li>
+              <li>Sistem Optik &amp; Transmisi</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal" data-delay="120">
+            <div class="timeline-card__meta">
+              <span class="status-pill mono">2019 – 2023</span>
+              <span class="mono text-muted">Sekolah Menengah Kejuruan dengan Masa Studi 4 Tahun</span>
+            </div>
+            <h3 class="timeline-card__heading">SMK Negeri 3 Salatiga, <span class="timeline-card__major">Teknik Mekatronika</span></h3>
+            <p class="timeline-card__desc">
+              Membangun landasan kuat pada sistem elektronika, kontrol otomatis, mekanik presisi,
+              dan logika pemecahan masalah teknis terintegrasi.
+            </p>
+            <ul class="tag-list" aria-label="Fokus studi SMK Negeri 3 Salatiga">
+              <li>Elektronika &amp; Kontrol</li>
+              <li>Otomasi Sistem</li>
+              <li>Hardware Troubleshooting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS ==================== -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">03 // SKILLS</span>
+          <h2 id="skills-heading" class="section-title">Skills</h2>
+          <p class="section-subtitle">Kompetensi teknis jaringan optik, routing IP, dan sistem operasional.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="mono skill-card__code">LAYER 01 // OPTICAL</span>
+              <h3>Optical Transport &amp; Fiber</h3>
+            </div>
+            <p class="skill-card__summary">
+              Pemantauan, analisis, dan integrasi jaringan transport optik berkapasitas tinggi.
+            </p>
+            <ul class="skill-chips">
+              <li>DWDM Huawei</li>
+              <li>DWDM Nokia</li>
+              <li>Analisis Jaringan Optik</li>
+              <li>Infrastruktur Fiber Optik</li>
+              <li>Optical Link Monitoring</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-delay="90">
+            <div class="skill-card__header">
+              <span class="mono skill-card__code">LAYER 02-03 // IP &amp; MPLS</span>
+              <h3>Routing, Switching &amp; Core</h3>
+            </div>
+            <p class="skill-card__summary">
+              Konfigurasi, integrasi transport-ke-IP, serta fondasi keamanan jaringan enterprise.
+            </p>
+            <ul class="skill-chips">
+              <li>Integrasi DWDM – Router MPLS</li>
+              <li>Enterprise Networking</li>
+              <li>Switching &amp; Routing</li>
+              <li>Wireless Essentials</li>
+              <li>Network Security &amp; Automation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-delay="180">
+            <div class="skill-card__header">
+              <span class="mono skill-card__code">OPS // SYSTEMS &amp; TEAM</span>
+              <h3>Systems, NOC &amp; Leadership</h3>
+            </div>
+            <p class="skill-card__summary">
+              Keterampilan sistem operasi Linux, pengawasan operasional, dan manajemen tim teknis.
+            </p>
+            <ul class="skill-chips">
+              <li>Linux Fundamentals</li>
+              <li>NOC Monitoring Workflow</li>
+              <li>Mekatronika &amp; Elektronika</li>
+              <li>Manajemen Tim Broadcast</li>
+              <li>Koordinasi Operasional</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EXPERIENCE ==================== -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">04 // EXPERIENCE</span>
+          <h2 id="experience-heading" class="section-title">Experience</h2>
+          <p class="section-subtitle">Pengalaman industri infrastruktur optik dan kepemimpinan organisasi.</p>
+        </header>
+
+        <div class="experience-list">
+          <article class="exp-card reveal">
+            <div class="exp-card__rail" aria-hidden="true">
+              <span class="exp-card__node"></span>
+            </div>
+            <div class="exp-card__content">
+              <div class="exp-card__top">
+                <div>
+                  <h3>DWDM Engineer Intern</h3>
+                  <p class="exp-card__org">PT Integrasi Jaringan Ekosistem (WEAVE)</p>
+                </div>
+                <span class="status-pill status-pill--active mono">Feb 2026 – Jul 2026</span>
+              </div>
+              <ul class="exp-card__bullets">
+                <li>Melakukan monitoring perangkat DWDM <strong>Huawei</strong> dan <strong>Nokia</strong> pada jaringan <strong>Java Backbone</strong> dan <strong>Bali Backbone</strong>, serta pengecekan kanal <strong>Optical Channel (OCH)</strong> pada port client yang belum terpakai.</li>
+                <li>Memperbarui dan mengumpulkan data <strong>span loss</strong> menggunakan <strong>Optical Doctor</strong> dan <strong>Optical Supervisory Channel (OSC)</strong> pada perangkat Huawei di berbagai site untuk mendukung evaluasi jaringan optik.</li>
+                <li>Terlibat dalam implementasi upgrade kapasitas link DWDM, termasuk <strong>IDC–Cirebon</strong> dan <strong>Cyber–Bandung</strong> dengan kapasitas <strong>2 × 100G</strong>, serta mendukung integrasi konektivitas DWDM dengan router <strong>MPLS</strong>.</li>
+                <li>Mendukung implementasi jalur <strong>pass-through backbone</strong>, termasuk Serpong–Cyber, Rawa Buaya–IDC, dan Surabaya–IDC melalui Site Cyber.</li>
+                <li>Melakukan pekerjaan infrastruktur fiber optik, meliputi patching, laying, jumper, pengecekan daya optik menggunakan <strong>Optical Power Meter (OPM)</strong>, serta penataan dan pelabelan kabel.</li>
+                <li>Mendukung inventarisasi perangkat DWDM Huawei dan Nokia, pengumpulan data konfigurasi jaringan, serta dokumentasi untuk perencanaan penambahan layanan dan pengembangan kapasitas jaringan.</li>
+                <li>Terlibat dalam assessment jaringan DWDM Nokia untuk evaluasi migrasi dari arsitektur <strong>Optical Line Amplifier (OLA)</strong> ke <strong>Reconfigurable Optical Add-Drop Multiplexer (ROADM)</strong>, serta kegiatan perencanaan desain jaringan.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>DWDM Huawei</li>
+                <li>DWDM Nokia</li>
+                <li>OCH / OSC</li>
+                <li>ROADM</li>
+                <li>MPLS Integration</li>
+                <li>Fiber Optic</li>
+              </ul>
+              <div class="doc-gallery" aria-label="Dokumentasi magang DWDM">
+                <button
+                  type="button"
+                  class="doc-thumb cert-trigger"
+                  data-cert-src="./Dokumentasi4.jpg"
+                  data-cert-title="Dokumentasi Kebersamaan Tim Network Development dan Tim DWDM"
+                  data-cert-caption="Dokumentasi kebersamaan selama kegiatan magang bersama tim Network Development, Direktur, dan staf perusahaan, serta foto bersama mentor lapangan dari tim DWDM. Momen ini menjadi bagian dari pengalaman belajar, berbagi pengetahuan, dan membangun hubungan profesional selama magang di bidang jaringan telekomunikasi."
+                >
+                  <img src="./Dokumentasi4.jpg" alt="Foto kebersamaan tim Network Development dan tim DWDM" width="320" height="200" loading="lazy" />
+                  <span class="doc-thumb__label">Kebersamaan Tim</span>
+                </button>
+                <button
+                  type="button"
+                  class="doc-thumb cert-trigger"
+                  data-cert-src="./Dokumentasi1.jpg"
+                  data-cert-title="Implementasi Infrastruktur Jaringan DWDM"
+                  data-cert-caption="Dokumentasi kegiatan pengerjaan dan implementasi infrastruktur jaringan DWDM di beberapa site, meliputi Surabaya, Cirebon, IDC 3D, dan Cyber."
+                >
+                  <img src="./Dokumentasi1.jpg" alt="Dokumentasi implementasi DWDM di Surabaya, Cirebon, IDC 3D, dan Cyber" width="320" height="200" loading="lazy" />
+                  <span class="doc-thumb__label">Site DWDM</span>
+                </button>
+                <button
+                  type="button"
+                  class="doc-thumb cert-trigger"
+                  data-cert-src="./Dokumentasi2.jpg"
+                  data-cert-title="Infrastruktur Jaringan Stasiun KAI JABODETABEK"
+                  data-cert-caption="Dokumentasi kegiatan pengerjaan dan pemeliharaan infrastruktur jaringan kantor dan berbagai site Stasiun KAI JABODETABEK."
+                >
+                  <img src="./Dokumentasi2.jpg" alt="Dokumentasi infrastruktur jaringan Stasiun KAI JABODETABEK" width="320" height="200" loading="lazy" />
+                  <span class="doc-thumb__label">KAI JABODETABEK</span>
+                </button>
+                <button
+                  type="button"
+                  class="doc-thumb cert-trigger"
+                  data-cert-src="./Dokumentasi3.jpg"
+                  data-cert-title="Perencanaan dan Dokumentasi Jaringan DWDM"
+                  data-cert-caption="Dokumentasi aktivitas teknis dan perencanaan jaringan DWDM, meliputi penyusunan planning jaringan, pengumpulan dan pembaruan data span loss, pengecekan serta update OCH (Optical Channel), pendataan konfigurasi perangkat Huawei dan Nokia, serta dokumentasi infrastruktur jaringan optik."
+                >
+                  <img src="./Dokumentasi3.jpg" alt="Dokumentasi perencanaan, span loss, OCH, dan konfigurasi Huawei Nokia" width="320" height="200" loading="lazy" />
+                  <span class="doc-thumb__label">Planning &amp; Data</span>
+                </button>
+              </div>
+              <div class="exp-card__actions">
+                <button
+                  type="button"
+                  class="btn-pulse cert-trigger"
+                  data-cert-src="./certificate-intern.jpg"
+                  data-cert-title="Certificate of Internship — PT. Integrasi Jaringan Ekosistem (WEAVE)"
+                >
+                  Sertifikat Magang
+                </button>
+                <a
+                  href="https://drive.google.com/file/d/1yKw5tVsxZuz913-v4O3hQHI4ml-qYTxY/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-pulse"
+                >
+                  Laporan Magang
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card reveal" data-delay="120">
+            <div class="exp-card__rail" aria-hidden="true">
+              <span class="exp-card__node"></span>
+            </div>
+            <div class="exp-card__content">
+              <div class="exp-card__top">
+                <div>
+                  <h3>Kepala Divisi Eksekutif</h3>
+                  <p class="exp-card__org">Team Broadcast PolinesTV</p>
+                </div>
+                <span class="status-pill mono">Mar 2024 – Okt 2025</span>
+              </div>
+              <ul class="exp-card__bullets">
+                <li>Memimpin arah eksekutif dan koordinasi antar-divisi dalam operasional Team Broadcast PolinesTV di Politeknik Negeri Semarang.</li>
+                <li>Mengawasi kesiapan tim produksi, tata kelola program, serta keandalan eksekusi teknis selama agenda siaran dan liputan kampus.</li>
+              </ul>
+              <ul class="tag-list">
+                <li>Executive Leadership</li>
+                <li>Broadcast Operations</li>
+                <li>Team Coordination</li>
+              </ul>
+              <div class="exp-card__actions">
+                <button
+                  type="button"
+                  class="btn-pulse cert-trigger"
+                  data-cert-src="./tim-divisi-eksekutif.jpg"
+                  data-cert-title="Tim Divisi Eksekutif — Team Broadcast PolinesTV"
+                >
+                  Foto Tim
+                </button>
+                <a
+                  href="https://www.instagram.com/share/BACWqQuWB6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-pulse"
+                >
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card exp-card--prior reveal">
+            <div class="exp-card__rail" aria-hidden="true">
+              <span class="exp-card__node"></span>
+            </div>
+            <div class="exp-card__content">
+              <div class="exp-card__top">
+                <div>
+                  <h3>Customer Service Assistant (Intern)</h3>
+                  <p class="exp-card__org">PDAM Kota Salatiga</p>
+                </div>
+                <span class="status-pill mono">Jan 2023 – May 2023</span>
+              </div>
+              <ul class="exp-card__bullets">
+                <li>Membantu kegiatan operasional yang berkaitan dengan pengelolaan barang gudang serta pemeliharaan jaringan pelanggan, baik di lingkungan kantor maupun di area layanan lapangan.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-card exp-card--prior reveal">
+            <div class="exp-card__rail" aria-hidden="true">
+              <span class="exp-card__node"></span>
+            </div>
+            <div class="exp-card__content">
+              <div class="exp-card__top">
+                <div>
+                  <h3>Electrical Construction &amp; Installation Technician (Intern)</h3>
+                  <p class="exp-card__org">PT Tri Pola Jaya</p>
+                </div>
+                <span class="status-pill mono">Jul 2022 – Nov 2022</span>
+              </div>
+              <ul class="exp-card__bullets">
+                <li>Terlibat dalam proyek distribusi listrik, terutama membantu pemasangan meteran listrik baru, penggantian dan peningkatan meteran yang sudah ada, serta pembaruan sistem pengukuran. Juga mendukung kegiatan pemasangan di lapangan sambil menerapkan standar keselamatan listrik dan kerja sama tim selama pelaksanaan proyek.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. PROJECTS (PLACEHOLDERS MARKED) ==================== -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">05 // PROJECTS</span>
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Proyek perkuliahan di bidang IoT &amp; infrastruktur jaringan serta portofolio produksi Team Broadcast PolinesTV.
+          </p>
+        </header>
+
+        <div class="project-filters reveal" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+            Semua <span class="filter-btn__count mono" data-count="all">5</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false">
+            IoT &amp; Sistem <span class="filter-btn__count mono" data-count="iot">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="networking" aria-pressed="false">
+            Jaringan &amp; Fiber <span class="filter-btn__count mono" data-count="networking">1</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="broadcast" aria-pressed="false">
+            Broadcast PolinesTV <span class="filter-btn__count mono" data-count="broadcast">3</span>
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="iot">
+            <div class="project-card__media-grid">
+              <button
+                type="button"
+                class="project-card__media project-card__media--diagram cert-trigger"
+                data-cert-src="./proyekiot.png"
+                data-cert-title="Skematik Rangkaian — Sistem Monitoring & Penyiraman Otomatis Berbasis IoT"
+                data-cert-caption="Skematik NodeMCU ESP8266 dengan sensor kelembapan tanah, DHT11, Logic-Level Converter, LCD 16x2 I2C, serta modul relay pengendali pompa DC mini."
+              >
+                <img src="./proyekiot.png" alt="Skematik rangkaian IoT NodeMCU ESP8266 dan sensor kelembapan tanah" width="640" height="400" loading="lazy" />
+              </button>
+              <button
+                type="button"
+                class="project-card__media cert-trigger"
+                data-cert-src="./proyekiot2.png"
+                data-cert-title="Desain PCB 3D — Sistem Monitoring & Penyiraman Otomatis Berbasis IoT"
+                data-cert-caption="Rancangan tata letak PCB 3D untuk modul NodeMCU ESP8266, dua modul relay pompa, logic-level converter, dan terminal konektor sensor."
+              >
+                <img src="./proyekiot2.png" alt="Desain PCB 3D sistem penyiraman tanaman otomatis berbasis NodeMCU ESP8266" width="640" height="400" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-card__top">
+              <span class="mono project-card__cat">Proyek Perkuliahan • IoT</span>
+            </div>
+            <h3 class="project-card__title">Sistem Monitoring dan Penyiraman Otomatis Berbasis IoT</h3>
+            <p class="project-card__desc">
+              Mengembangkan sistem monitoring dan penyiraman tanaman otomatis berbasis Internet of Things (IoT)
+              untuk memantau tingkat kelembapan tanah sekaligus mengendalikan penyiraman. Sistem menggunakan
+              NodeMCU ESP8266 dan sensor kelembapan tanah untuk mengumpulkan data secara <em>real-time</em> dan
+              mengaktifkan pompa air otomatis sesuai ambang batas kelembapan yang ditetapkan, serta terhubung
+              dengan antarmuka web untuk pemantauan dan kendali jarak jauh.
+            </p>
+            <dl class="project-specs">
+              <div class="project-specs__row">
+                <dt class="mono">Proyek</dt>
+                <dd>Sistem Penyiraman Tanaman Otomatis</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Platform</dt>
+                <dd>Internet of Things</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Mikrokontroler</dt>
+                <dd>NodeMCU ESP8266</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Pemrograman</dt>
+                <dd>Arduino IDE (C/C++)</dd>
+              </div>
+            </dl>
+            <ul class="tag-list">
+              <li>NodeMCU ESP8266</li>
+              <li>Soil Moisture Sensor</li>
+              <li>Web Monitoring</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal" data-category="networking" data-delay="60">
+            <div class="project-card__media-grid">
+              <button
+                type="button"
+                class="project-card__media project-card__media--diagram cert-trigger"
+                data-cert-src="./proyekjarkom.png"
+                data-cert-title="Simulasi Topologi Hybrid — Gedung Teknik Elektro UNNES (E6 & E8)"
+                data-cert-caption="Topologi jaringan Gedung Teknik Elektro E6 dan E8 UNNES pada Cisco Packet Tracer dengan integrasi router, catalyst switch, wireless access point, data center, dan backbone fiber optik."
+              >
+                <img src="./proyekjarkom.png" alt="Simulasi topologi jaringan Gedung Teknik Elektro E6 dan E8 UNNES di Cisco Packet Tracer" width="640" height="400" loading="lazy" />
+              </button>
+              <button
+                type="button"
+                class="project-card__media project-card__media--diagram cert-trigger"
+                data-cert-src="./proyekjarkom2.png"
+                data-cert-title="Tabel Segmentasi VLAN & Pengalamatan IP — Gedung Teknik Elektro UNNES"
+                data-cert-caption="Perencanaan pengalamatan IP, VLAN 61–63 dan 81–83 per lantai, link core/edge /30, serta gateway Data Center untuk Gedung E6 dan E8."
+              >
+                <img src="./proyekjarkom2.png" alt="Tabel segmentasi VLAN dan pengalamatan IP Gedung E6 dan E8 UNNES" width="640" height="400" loading="lazy" />
+              </button>
+            </div>
+            <div class="project-card__top">
+              <span class="mono project-card__cat">Proyek Perkuliahan • Jaringan</span>
+            </div>
+            <h3 class="project-card__title">Perancangan Infrastruktur Jaringan Gedung Teknik Elektro — UNNES</h3>
+            <p class="project-card__desc">
+              Merancang infrastruktur jaringan komputer untuk Gedung Teknik Elektro (E6 dan E8) di Universitas
+              Negeri Semarang dengan arsitektur jaringan terstruktur menggunakan topologi hybrid. Rancangan ini
+              mengintegrasikan router, switch, wireless access point, serta koneksi backbone fiber optik—meliputi
+              segmentasi jaringan, perencanaan konfigurasi VLAN, pengalamatan IP, dan simulasi di Cisco Packet
+              Tracer untuk mendukung konektivitas antarlantai dan antargedung.
+            </p>
+            <dl class="project-specs">
+              <div class="project-specs__row">
+                <dt class="mono">Proyek</dt>
+                <dd>Infrastruktur Jaringan Kampus</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Lokasi</dt>
+                <dd>Universitas Negeri Semarang</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Simulasi</dt>
+                <dd>Cisco Packet Tracer</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Perangkat</dt>
+                <dd>Cisco Router, Catalyst Switch, Access Point</dd>
+              </div>
+              <div class="project-specs__row">
+                <dt class="mono">Backbone</dt>
+                <dd>Fiber Optik</dd>
+              </div>
+            </dl>
+            <ul class="tag-list">
+              <li>Hybrid Topology</li>
+              <li>VLAN &amp; IP Addressing</li>
+              <li>Fiber Optic Backbone</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal" data-category="broadcast" data-delay="120">
+            <button
+              type="button"
+              class="project-card__media cert-trigger"
+              data-cert-src="./poltiv1.jpg"
+              data-cert-title="Behind the Lens — Wisuda Pusat ke-54 Politeknik Negeri Semarang"
+              data-cert-caption="Selain mengambil gambar secara improvisasi, saya juga mengikuti arahan program director serta berkoordinasi dengan assistant camera untuk menjaga konsistensi pengambilan gambar, ketepatan waktu, dan kelancaran alur produksi."
+            >
+              <img src="./poltiv1.jpg" alt="Kamera dan tim broadcast saat Wisuda ke-54 Polines" width="640" height="400" loading="lazy" />
+            </button>
+            <div class="project-card__top">
+              <span class="mono project-card__cat">Team Broadcast PolinesTV</span>
+            </div>
+            <h3 class="project-card__title">Behind the Lens — Capturing Key Moments for Broadcast Production</h3>
+            <p class="project-card__desc">
+              Selain mengambil gambar secara improvisasi, saya juga mengikuti arahan program director serta
+              berkoordinasi dengan assistant camera untuk menjaga konsistensi pengambilan gambar, ketepatan waktu,
+              dan kelancaran alur produksi selama proses pengambilan gambar.
+            </p>
+            <div class="project-card__metric">
+              <span class="mono">ACARA</span>
+              <span>54th Graduation Ceremony of Politeknik Negeri Semarang</span>
+            </div>
+            <p class="project-card__event">
+              Wisuda Pusat ke-54 Magister Terapan, Sarjana Terapan, dan Diploma Tiga Politeknik Negeri Semarang.
+            </p>
+            <ul class="tag-list">
+              <li>Camera Operator</li>
+              <li>Live Broadcast</li>
+              <li>Program Director Coordination</li>
+            </ul>
+            <div class="project-card__footer">
+              <a
+                href="https://www.youtube.com/live/Kb4xGNIHDP4?si=pbC4SB3GLs5xRxqV"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pulse btn-pulse--sm"
+              >
+                YouTube
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="broadcast" data-delay="80">
+            <button
+              type="button"
+              class="project-card__media cert-trigger"
+              data-cert-src="./poltiv2.jpg"
+              data-cert-title="Video Production — Behind the Scenes"
+              data-cert-caption="Berkontribusi sebagai Camera Operator dalam proyek video profil Polines dengan tema Menuju Zona Integritas dan Wilayah Bebas dari Korupsi."
+            >
+              <img src="./poltiv2.jpg" alt="Behind the scenes produksi video profil Polines" width="640" height="400" loading="lazy" />
+            </button>
+            <div class="project-card__top">
+              <span class="mono project-card__cat">Team Broadcast PolinesTV</span>
+            </div>
+            <h3 class="project-card__title">Video Production — Behind the Scenes</h3>
+            <p class="project-card__desc">
+              Berkontribusi sebagai Camera Operator dalam proyek video profil Polines dengan tema
+              “Menuju Zona Integritas dan Wilayah Bebas dari Korupsi.” Bertanggung jawab dalam pengambilan gambar
+              dengan menjaga komposisi frame, pencahayaan, dan fokus agar menghasilkan visual yang berkualitas.
+              Mengambil berbagai sudut pengambilan gambar untuk mendukung alur cerita serta berkolaborasi dengan
+              tim produksi dan sutradara agar visual selaras dengan nilai integritas.
+            </p>
+            <ul class="tag-list">
+              <li>Camera Operator</li>
+              <li>Video Production</li>
+              <li>Framing &amp; Lighting</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal" data-category="broadcast" data-delay="140">
+            <button
+              type="button"
+              class="project-card__media cert-trigger"
+              data-cert-src="./poltiv3.jpg"
+              data-cert-title="Behind the Lens — Wisuda ke-53 Politeknik Negeri Semarang"
+              data-cert-caption="Selain mengambil gambar secara improvisasi, saya juga berperan sebagai master camera serta berkoordinasi dengan Camera 2 untuk menyelaraskan sudut pengambilan gambar, timing, dan pergerakan kamera."
+            >
+              <img src="./poltiv3.jpg" alt="Master camera saat Wisuda ke-53 Polines" width="640" height="400" loading="lazy" />
+            </button>
+            <div class="project-card__top">
+              <span class="mono project-card__cat">Team Broadcast PolinesTV</span>
+            </div>
+            <h3 class="project-card__title">Behind the Lens — Capturing Key Moments for Broadcast Production</h3>
+            <p class="project-card__desc">
+              Selain mengambil gambar secara improvisasi, saya juga berperan sebagai master camera serta
+              berkoordinasi dengan Camera 2 untuk menyelaraskan sudut pengambilan gambar, timing, dan pergerakan
+              kamera sehingga arah visual tetap konsisten dan alur produksi berjalan lancar.
+            </p>
+            <div class="project-card__metric">
+              <span class="mono">ACARA</span>
+              <span>53rd Graduation Ceremony of Politeknik Negeri Semarang</span>
+            </div>
+            <p class="project-card__event">
+              Wisuda ke-53 Magister Terapan, Sarjana Terapan, dan Diploma Tiga Politeknik Negeri Semarang.
+            </p>
+            <ul class="tag-list">
+              <li>Master Camera</li>
+              <li>Live Broadcast</li>
+              <li>Camera Coordination</li>
+            </ul>
+            <div class="project-card__footer">
+              <a
+                href="https://www.youtube.com/live/OenUObL7ViA?si=6mjuiYpUNuYCd2XN"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pulse btn-pulse--sm"
+              >
+                YouTube
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CERTIFICATES ==================== -->
+    <section id="certificates" class="section" aria-labelledby="certificates-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">06 // CERTIFICATES</span>
+          <h2 id="certificates-heading" class="section-title">Certificates</h2>
+          <p class="section-subtitle">Sertifikat magang industri dan sertifikasi resmi jaringan dari Cisco Networking Academy.</p>
+        </header>
+
+        <div class="certs-grid">
+          <article class="cert-card reveal">
+            <div class="cert-card__top">
+              <span class="cert-card__issuer mono">PT. Integrasi Jaringan Ekosistem [WEAVE]</span>
+              <div class="cert-card__actions-top">
+                <span class="status-pill status-pill--active mono">Feb – Jul 2026</span>
+                <button
+                  type="button"
+                  class="btn-pulse btn-pulse--sm cert-trigger"
+                  data-cert-src="./certificate-intern.jpg"
+                  data-cert-title="Certificate of Internship — PT. Integrasi Jaringan Ekosistem [WEAVE]"
+                >
+                  Sertifikat
+                </button>
+              </div>
+            </div>
+            <h3>Certificate of Internship — DWDM Netdev Support</h3>
+            <p>
+              Sertifikat penyelesaian program magang industri (2 Februari – 31 Juli 2026) sebagai
+              DWDM Netdev Support di PT. Integrasi Jaringan Ekosistem [WEAVE].
+            </p>
+          </article>
+
+          <article class="cert-card reveal" data-delay="80">
+            <div class="cert-card__top">
+              <span class="cert-card__issuer mono">Cisco Networking Academy</span>
+              <div class="cert-card__actions-top">
+                <span class="status-pill status-pill--active mono">Feb 2026</span>
+                <button
+                  type="button"
+                  class="btn-pulse btn-pulse--sm cert-trigger"
+                  data-cert-src="./CCNA-Enterprise-Networking-Security-and-Automation.jpg"
+                  data-cert-title="CCNA: Enterprise Networking, Security, and Automation (Feb 2026)"
+                >
+                  Sertifikat
+                </button>
+              </div>
+            </div>
+            <h3>CCNA: Enterprise Networking, Security, and Automation</h3>
+            <p>
+              Kompetensi perancangan arsitektur jaringan skala enterprise, OSPF, keamanan perimeter,
+              ACL, NAT, serta pengenalan otomasi jaringan berbasis API.
+            </p>
+          </article>
+
+          <article class="cert-card reveal" data-delay="140">
+            <div class="cert-card__top">
+              <span class="cert-card__issuer mono">Cisco Networking Academy</span>
+              <div class="cert-card__actions-top">
+                <span class="status-pill status-pill--active mono">Jun 2025</span>
+                <button
+                  type="button"
+                  class="btn-pulse btn-pulse--sm cert-trigger"
+                  data-cert-src="./CCNA-Switching-Routing-and-Wireless-Essentials.jpg"
+                  data-cert-title="CCNA: Switching, Routing, and Wireless Essentials (Jun 2025)"
+                >
+                  Sertifikat
+                </button>
+              </div>
+            </div>
+            <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+            <p>
+              Penguasaan konfigurasi VLAN, STP, EtherChannel, routing dinamis/statis, DHCP,
+              dan pengamanan dasar jaringan lokal maupun nirkabel.
+            </p>
+          </article>
+
+          <article class="cert-card reveal" data-delay="200">
+            <div class="cert-card__top">
+              <span class="cert-card__issuer mono">Cisco Networking Academy</span>
+              <div class="cert-card__actions-top">
+                <span class="status-pill status-pill--active mono">Dec 2024</span>
+                <button
+                  type="button"
+                  class="btn-pulse btn-pulse--sm cert-trigger"
+                  data-cert-src="./Linux-Unhatched.jpg"
+                  data-cert-title="Linux Unhatched — Cisco Networking Academy (Dec 2024)"
+                >
+                  Sertifikat
+                </button>
+              </div>
+            </div>
+            <h3>Linux Unhatched</h3>
+            <p>
+              Fondasi sistem operasi Linux, navigasi command-line (CLI), manajemen berkas dan hak akses,
+              sebagai bekal administrasi server dan utilitas jaringan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT ==================== -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow mono">07 // CONTACT</span>
+          <h2 id="contact-heading" class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Terhubung langsung melalui email atau LinkedIn untuk peluang network engineering &amp; kolaborasi.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-channels reveal">
+            <article class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="mono contact-card__label">EMAIL DIRECT</span>
+                <a href="mailto:fhramadhan27@gmail.com" class="contact-card__value">fhramadhan27@gmail.com</a>
+                <div class="contact-card__actions">
+                  <a href="mailto:fhramadhan27@gmail.com" class="btn btn--secondary btn--sm">Kirim Email</a>
+                  <button
+                    type="button"
+                    class="icon-btn"
+                    id="copy-email-btn"
+                    data-email="fhramadhan27@gmail.com"
+                    aria-label="Salin alamat email"
+                    title="Salin alamat email"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <div class="contact-card__icon contact-card__icon--ghost" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="mono contact-card__label">LINKEDIN PROFILE</span>
+                <a
+                  href="https://www.linkedin.com/in/fdlilahnf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-card__value"
+                >
+                  www.linkedin.com/in/<wbr>fdlilahnf
+                </a>
+                <div class="contact-card__actions">
+                  <a
+                    href="https://www.linkedin.com/in/fdlilahnf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--secondary btn--sm"
+                  >
+                    Buka LinkedIn
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Client-side Mailto Composer (zero backend, zero external API) -->
+          <form class="noc-panel contact-form reveal" id="mailto-form" data-delay="120" novalidate>
+            <div class="noc-panel__bar">
+              <span class="noc-panel__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mono noc-panel__title">compose://mailto-client</span>
+            </div>
+            <div class="noc-panel__body">
+              <div class="form-group">
+                <label for="sender-name">Nama / Instansi</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Nama Anda atau perusahaan"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message-subject">Subjek</label>
+                <input
+                  type="text"
+                  id="message-subject"
+                  name="subject"
+                  placeholder="Contoh: Peluang Network Engineer / Diskusi Teknis"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message-body">Pesan</label>
+                <textarea
+                  id="message-body"
+                  name="message"
+                  rows="4"
+                  placeholder="Tulis pesan singkat Anda di sini..."
+                  required
+                ></textarea>
+              </div>
+              <div class="form-footer">
+                <button type="submit" class="btn btn--primary">
+                  <span>Buka Aplikasi Email</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+                <p class="form-hint mono" id="form-status" role="status" aria-live="polite">
+                  Menggunakan client email perangkat Anda (tanpa backend).
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p>&copy; <span id="current-year">2026</span> Fadlilah Hanif Ramadhan S. Dibangun dengan HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:fhramadhan27@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/fdlilahnf" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top" class="mono back-to-top" id="back-to-top">↑ Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal untuk Sertifikat -->
+  <div
+    class="cert-modal"
+    id="cert-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    hidden
+  >
+    <div class="cert-modal__backdrop" data-cert-close></div>
+    <div class="cert-modal__dialog">
+      <div class="cert-modal__header">
+        <h3 id="cert-modal-title" class="cert-modal__title">Certificate Preview</h3>
+        <button
+          type="button"
+          class="cert-modal__close"
+          id="cert-modal-close"
+          aria-label="Tutup pratinjau sertifikat"
+          data-cert-close
+        >
+          &times;
+        </button>
+      </div>
+      <div class="cert-modal__body">
+        <img id="cert-modal-img" src="./certificate-intern.jpg" alt="" />
+        <p class="cert-modal__caption" id="cert-modal-caption" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback for copy email / actions -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
